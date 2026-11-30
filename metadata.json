@@ -1,0 +1,8 @@
+{
+  "name": "Claritas Privacy Commons",
+  "description": "An educational Data Privacy Awareness platform covering personal data protection, privacy policy literacy, the Data Privacy Act of 2012 (RA 10173), and ethical IT practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
